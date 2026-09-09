@@ -65,6 +65,7 @@
 ||depot-online.de^
 ||kibek.de^
 ||betten.de^
+||vbs-hobby.com^
 
 ! --- Teleshopping ---
 ||qvc.de^
